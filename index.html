@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stellar Precision</title>
+
+  
+  <link rel="stylesheet" href="/main.css">
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  
+  <header id="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#" class="logo-wrapper "><img src="/assets/png/Stellar Precision (4).png" alt="" class="logo"></a>
+      </div>
+
+      <button id="menu-toggle" aria-label="Toggle menu"><i class="bi bi-list"></i></button>
+
+      <nav id="navbar" aria-label="Main navigation">
+        <ul id="nav-list">
+          <li><a class="nav-link" href="#hero">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#categories">Categories</a></li>
+          <li><a class="nav-link" href="#features">Certifications</a></li>
+          <li><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <h1>Engineering Time with Precision</h1>
+      <p class="lead">Showcasing premium scientific and timekeeping instruments — crafted for accuracy and reliability.</p>
+      <a href="#categories" class="btn btn-primary">Explore Categories</a>
+    </div>
+  </section>
+
+  
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-title">
+        <h2>About Stellar Precision</h2>
+        <p>We specialise in precision instruments used by labs, researchers, and professionals worldwide. Our products are ISO-calibrated and engineered to last.</p>
+      </div>
+      <div class="about-list">
+        <div class="about-item"><i class="bi bi-check-circle"></i> ISO-certified precision equipment</div>
+        <div class="about-item"><i class="bi bi-check-circle"></i> Expert engineering & calibration</div>
+        <div class="about-item"><i class="bi bi-check-circle"></i> Reliable warranties & support</div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="categories" class="section categories">
+    <div class="container">
+      <div class="section-title">
+        <h2>Product Categories</h2>
+        <p>Choose a category to view sample products.</p>
+      </div>
+
+      <div id="category-list" class="category-list" aria-live="polite"></div>
+    </div>
+  </section>
+
+  
+  <section id="products" class="section products">
+    <div class="container">
+      <div class="section-title">
+        <h2 id="active-category-title">Products</h2>
+        <p id="active-category-desc">Select a category above to view its products.</p>
+      </div>
+
+      <div id="product-grid" class="product-grid"></div>
+    </div>
+  </section>
+
+  
+  <section id="features" class="section certifications">
+    <div class="container">
+      <div class="section-title">
+        <h2>Certifications & Quality</h2>
+        <p>We adhere to the highest standards of quality and calibration.</p>
+      </div>
+      <div class="cert-list">
+        <span class="cert">ISO 9001:2015</span>
+        <span class="cert">ISO/IEC Calibration</span>
+        <span class="cert">2-Year Warranty</span>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <div class="section-title">
+        <h2>Testimonials</h2>
+        <p>What our clients say.</p>
+      </div>
+
+      <div class="testimonial-wrap">
+        <article class="testimonial">
+          <p>"Stellar Precision instruments have elevated our measurement standards — superb accuracy." </p>
+          <h4>Dr. Aditya — Chrono Labs</h4>
+        </article>
+
+        <article class="testimonial">
+          <p>"Reliable, durable, and precise — highly recommended for research applications."</p>
+          <h4>Prof. R. Aditya — TimeTech Institute</h4>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact</h2>
+        <p>For inquiries, custom solutions and support.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card"><i class="bi bi-geo-alt"></i>
+          <h4>Location</h4>
+          <p>New Delhi, India</p>
+        </div>
+        <div class="contact-card"><i class="bi bi-envelope"></i>
+          <h4>Email</h4>
+          <p>contact@stellarprecision.com</p>
+        </div>
+        <div class="contact-card"><i class="bi bi-phone"></i>
+          <h4>Phone</h4>
+          <p>+91 1234567890</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <h3>Stellar Precision</h3>
+        <p>Engineering Time with Precision</p>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; <span id="year"></span> Stellar Precision. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  
+  <div id="product-modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-body">
+        <img id="modal-img" src="" alt="">
+        <div class="modal-info">
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <p class="modal-price" id="modal-price"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <script src="/main.js"></script>
+</body>
+</html>
